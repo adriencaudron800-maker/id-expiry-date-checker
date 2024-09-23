@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "id-expiry-date-checker"
+version = "0.1.0"
+description = "Check an ID or passport's issue and expiry dates: expired, days left, minimum remaining validity, and sanity checks."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["id-verification", "passport", "expiry-date", "document-verification", "kyc", "validation", "travel"]
+
+[project.scripts]
+doc-dates = "doc_dates.__main__:main"
+
+[tool.setuptools]
+packages = ["doc_dates"]
